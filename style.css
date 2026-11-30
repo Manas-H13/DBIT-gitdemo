@@ -1,83 +1,10 @@
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+style.css
 
 body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    background-color: lightblue;
     text-align: center;
 }
 
-header {
-    background: linear-gradient(90deg, #ff512f, #dd2476);
-    color: white;
-    padding: 35px;
-}
-
-header h1 {
-    font-size: 36px;
-    margin-bottom: 10px;
-}
-
-nav {
-    background-color: #6c5ce7;
-    padding: 18px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 15px;
-    font-size: 18px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #ffe66d;
-}
-
-.container {
-    background-color: white;
-    margin: 60px auto;
-    padding: 40px;
-    width: 80%;
-    max-width: 700px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
-}
-
-.container h2 {
-    color: #ff512f;
-    margin-bottom: 20px;
-}
-
-.container p {
-    color: #444;
-    font-size: 18px;
-    line-height: 1.6;
-}
-
-button {
-    background-color: #00b894;
-    color: white;
-    border: none;
-    padding: 14px 30px;
-    margin-top: 25px;
-    border-radius: 25px;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #0984e3;
-}
-
-footer {
-    background-color: #2d3436;
-    color: white;
-    padding: 20px;
-    margin-top: 40px;
+h1 {
+    color: darkblue;
 }
