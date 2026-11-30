@@ -2,7 +2,7 @@ readme.md
 
 # Git VS Code Lab
 
-This project demonstrates Git operations
+This project demonstrates Gittttt operations
 using Visual Studio Code.
 
 
